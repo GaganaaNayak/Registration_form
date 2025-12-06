@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration — Light Theme</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<main class="card">
+  <h1>Registration Form</h1>
+  <p style="color:var(--text-muted); margin-bottom:18px;">
+    Please fill in your details below to register.
+  </p>
+
+  <form id="regForm" action="process.php" method="post" novalidate>
+    <label>
+      Full Name
+      <input name="fullname" type="text" placeholder="Enter your full name" required>
+    </label>
+
+    <label>
+      Email Address
+      <input name="email" type="email" placeholder="example@gmail.com" required>
+    </label>
+
+    <label>
+      Phone Number
+      <input name="phone" type="tel" placeholder="+91 9876543210">
+    </label>
+
+    <label>
+      Course
+      <select name="course">
+        <option value="Web Development">Web Development</option>
+        <option value="Data Science">Data Science</option>
+        <option value="Computer Graphics">Computer Graphics</option>
+      </select>
+    </label>
+
+    <label>
+      Comments
+      <textarea name="comments" rows="3" placeholder="Any additional information..."></textarea>
+    </label>
+
+    <div class="actions">
+      <button type="submit">Submit</button>
+    </div>
+
+    <div id="formMsg" class="msg"></div>
+  </form>
+</main>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
